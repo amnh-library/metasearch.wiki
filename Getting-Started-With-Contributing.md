@@ -5,3 +5,6 @@ Firstly, issue tracking and project management for this application is actually 
 
 Example: feature/12-add_number_of_results
 
+## Pull Requests
+
+Please do not directly merge anything into develop branch (and NEVER into master branch); instead please create a pull request for your new branch and another contributor will review it. 
