@@ -2,10 +2,12 @@
 
 The first step of deploying to development is to make sure that the master branch is ready for a release from the dev branch. When your dev branch is ready, follow the instructions below to merge master into dev (which keeps the master branch clean):
 
-`(on branch development)$ git merge master
+`
+(on branch development)$ git merge master
 (resolve any merge conflicts if there are any)
 git checkout master
-git merge --no-ff development`
+git merge --no-ff development
+`
 
 
 Now that master is ready to deploy, proceed to the dev server, cd into the metasearch directory and run:
