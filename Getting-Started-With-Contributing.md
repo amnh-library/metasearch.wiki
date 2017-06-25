@@ -1,3 +1,6 @@
+## Code Standards
+
+Be sure to check out the [code standards](https://github.com/amnh-library/metasearch/wiki/Code-Standards) before making any contributions.
 
 ## Git Branching and Features
 
