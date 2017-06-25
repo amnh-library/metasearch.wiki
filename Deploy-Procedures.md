@@ -19,7 +19,7 @@ Next cd .. up one directory and run the build command:
 
 `npm run build`
 
-There should now be a new minified version of the metasearch application living in the build directory, and the web server should already be pointing at it.
+There should now be a new minified version of the metasearch application living in the build directory, and the web server should already be pointing at it on http://search-dev.library.amnh.org.
 
 ### Production Deploy
 
