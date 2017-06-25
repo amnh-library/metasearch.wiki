@@ -7,16 +7,19 @@ The first step of deploying to development is to make sure that the master branc
     git checkout master
     git merge --no-ff development
 
-Now that master is ready to deploy, proceed to the dev server, cd into the metasearch directory and run:
+Now that master is ready to deploy, proceed to the dev server and run:
 
+    cd metasearch
     git pull origin master
 
-Next you will cd into the library-metasearch/build directory and run this command to remove the existing production deploy:
+Next you will run these command to remove the existing production deploy:
 
+    cd library-metasearch/build
     rm -rf *
 
-Next cd .. up one directory and run the build command:
+Next run the build command:
 
+    cd ..
     npm run build
 
 There should now be a new minified version of the metasearch application living in the build directory, and the web server should already be pointing at it on http://search-dev.library.amnh.org.
