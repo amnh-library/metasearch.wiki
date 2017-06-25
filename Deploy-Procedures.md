@@ -1,6 +1,6 @@
 ### Dev Deploy
 
-The first step of deploying to development is to make sure that the master branch is ready for a release from the dev branch. When your dev branch is ready, follow the instructions below to merge master into dev (which keeps the master branch clean):
+The first step of staging a deployment to development is to make sure that the master branch is ready for a release from the dev branch. When your dev branch is ready, follow the instructions below to merge master into dev (which keeps the master branch clean):
 
     (on branch development)$ git merge master
     (resolve any merge conflicts if there are any)
