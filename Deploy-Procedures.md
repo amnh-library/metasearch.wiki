@@ -12,7 +12,7 @@ Now that master is ready to deploy, proceed to the dev server and run:
     cd metasearch
     git pull origin master
 
-Next you will run these command to remove the existing production deploy:
+Next you will run these commands to remove the existing production deploy:
 
     cd library-metasearch/build
     rm -rf *
