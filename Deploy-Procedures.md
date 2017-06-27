@@ -23,7 +23,7 @@ Next run the build command:
     cd ..
     npm run build
 
-There should now be a new minified version of the metasearch application living in the build directory, and the web server should already be pointing at it on http://search-dev.library.amnh.org. Please note this URL is currently only available to you if you are on internal AMNH networks. If everything is working, you can 'rm -rf build.old'.
+There should now be a new minified version of the metasearch application living in the build directory, and the web server should already be pointing at it on http://search-dev.library.amnh.org. If everything is working, you can 'rm -rf build.old'. Please note this URL is currently only available to you if you are on internal AMNH networks.
 
 ### Production Deploy
 
