@@ -6,6 +6,7 @@ The first step of staging a deployment to development is to make sure that the m
     (resolve any merge conflicts if there are any)
     git checkout master
     git merge --no-ff development
+    git push origin master
 
 Now that master is ready to deploy, proceed to the dev server and run:
 
