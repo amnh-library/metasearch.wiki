@@ -22,8 +22,8 @@ Next run the build command:
     cd ..
     npm run build
 
-There should now be a new minified version of the metasearch application living in the build directory, and the web server should already be pointing at it on http://search-dev.library.amnh.org.
+There should now be a new minified version of the metasearch application living in the build directory, and the web server should already be pointing at it on http://search-dev.library.amnh.org. Please note this URL is currently only available to you if you are on internal AMNH networks.
 
 ### Production Deploy
 
-Please contact IT to schedule a production deploy using standard call center procedure. When the dev server is tested and ready, IT will mirror dev into production.
+Please contact IT to schedule a production deploy using standard call center procedure. When the dev server is tested and ready, IT will mirror dev into production at the URL http://search.library.amnh.org/. Please note this URL is currently only available to you if you are on internal AMNH networks.
